@@ -1,6 +1,18 @@
-# xummary
+<p align="center">
+  <img src="docs/icon.png" width="128" height="128" alt="Xummary icon">
+</p>
 
-**Your X timeline, read once a day instead of scrolled all day.**
+<h1 align="center">xummary</h1>
+
+<p align="center"><b>Your X timeline, read once a day instead of scrolled all day.</b></p>
+
+<p align="center">
+  <a href="https://github.com/kernoeb/xummary/releases/latest"><img src="https://badgen.net/github/release/kernoeb/xummary/stable?label=release" alt="Latest release"></a>
+  <a href="LICENSE"><img src="https://badgen.net/badge/licence/MIT/blue" alt="Licence: MIT"></a>
+  <img src="https://badgen.net/badge/macOS/14%2B/black?icon=apple" alt="macOS 14 or later">
+  <a href="https://www.rust-lang.org"><img src="https://badgen.net/badge/Rust/1.82%2B/orange?icon=rust" alt="Rust 1.82 or later"></a>
+  <img src="https://badgen.net/badge/Swift/6/F05138?icon=swift" alt="Swift 6">
+</p>
 
 `xummary` pulls a few pages of your **For You** and **Following** feeds, sends
 them to Claude, and gives you one grouped briefing of what actually happened.
